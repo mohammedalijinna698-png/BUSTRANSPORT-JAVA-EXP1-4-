@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bus Passenger Login</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #eaf0f6;
+            padding: 30px;
+        }
+
+        form {
+            background: white;
+            width: 350px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            box-sizing: border-box;
+        }
+
+        button {
+            background: #174c78;
+            color: white;
+            padding: 10px;
+            width: 100%;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<form action="LoginServlet" method="post">
+
+    <h2>Bus Passenger Login</h2>
+
+    Username:
+    <input type="text" name="username" required>
+
+    Password:
+    <input type="password" name="password" required>
+
+    <button type="submit">Login</button>
+
+    <p>New passenger?
+       <a href="signup.html">Sign Up</a>
+    </p>
+
+</form>
+
+</body>
+</html>

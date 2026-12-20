@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bus Pass Registration</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #eaf0f6;
+            padding: 30px;
+        }
+        form {
+            background: white;
+            padding: 25px;
+            width: 400px;
+            margin: auto;
+            border-radius: 10px;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 7px 0;
+            box-sizing: border-box;
+        }
+        button {
+            background: #174c78;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+<form action="RegisterServlet" method="post">
+
+<h2>Bus Pass Registration</h2>
+
+<label>Passenger Name</label>
+<input type="text" name="name" required
+       pattern="[A-Za-z ]+">
+
+<label>Register Number</label>
+<input type="text" name="regno"
+       value="23" required>
+
+<label>Email</label>
+<input type="email" name="email" required>
+
+<label>Bus Route</label>
+<select name="route" required>
+    <option value="">Select Route</option>
+    <option>Route 1 - City</option>
+    <option>Route 2 - College</option>
+    <option>Route 3 - Railway Station</option>
+</select>
+
+<label>Boarding Stop</label>
+<input type="text" name="stop" required>
+
+<label>Boarding Time</label>
+<input type="time" name="time" required>
+
+<label>Pass Type</label><br>
+<input type="radio" name="pass" value="Monthly" required>
+Monthly
+<input type="radio" name="pass" value="Quarterly">
+Quarterly
+
+<br><br>
+
+<label>Facilities Required</label><br>
+<input type="checkbox" name="facilities" value="AC">
+AC
+<input type="checkbox" name="facilities" value="Reserved Seat">
+Reserved Seat
+<input type="checkbox" name="facilities" value="Student Discount">
+Student Discount
+
+<br><br>
+
+<label>Additional Comments</label>
+<textarea name="comments"></textarea>
+
+<button type="submit">Register</button>
+
+</form>
+</body>
+</html>
